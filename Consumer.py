@@ -14,10 +14,10 @@ ONE = {"wins": 6}
 
 tests = [
     (1,  "GET /<resource>",                 "GET",    "",      None,        200),        "POST",   "",      FULL,        201),
+    (5,  "POST all required fields", 
     (2,  "GET /<resource>/<valid id>",      "GET",    "/{id}", None,        200),
     (3,  "GET /<resource>/9999",            "GET",    "/9999", None,        404),
     (4,  "GET /<resource>/abc",             "GET",    "/abc",  None,        [404, 400]),
-    (5,  "POST all required fields", 
     (6,  "POST empty body {}",              "POST",   "",      {},          400),
     (7,  "POST missing one required field", "POST",   "",      MISSING,     400),
     (8,  "POST text in a number field",     "POST",   "",      TEXT,        400),
